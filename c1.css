@@ -1,0 +1,46 @@
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(rgba(15,23,42,.85),rgba(15,23,42,.85)),
+  url("https://images.unsplash.com/photo-1599058917212-d750089bc07a");
+  background-size:cover;
+  color:white;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:15px 40px;
+  background:#020617;
+}
+
+.logo span{color:#ef4444}
+
+.section{padding:70px 10%}
+
+.buttons button,
+.slots button{
+  padding:10px 20px;
+  background:#1e293b;
+  color:white;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.buttons button.active,
+.slots button.active{
+  background:#ef4444;
+}
+
+.booking{
+  background:rgba(30,41,59,.85);
+  padding:25px;
+  border-radius:15px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}

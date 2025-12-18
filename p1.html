@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Power-Core GYM</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS FILE -->
+<link rel="stylesheet" href="c1.css">
+</head>
+<script src="script.js"></script>
+<body>
+
+<header>
+  <div class="logo">🏋️ <span>Power-Core</span> GYM</div>
+  <nav>
+    <a href="#workout">Workout</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#booking">Booking</a>
+    <button class="header-btn" onclick="goTop()">Home</button>
+    <button class="header-btn share" onclick="shareWebsite()">Share</button>
+  </nav>
+</header>
+
+<section id="workout" class="section">
+<h1>Gym Workout Guide</h1>
+<div class="buttons">
+  <button class="active" onclick="changeWorkout('chest',this)">Chest</button>
+  <button onclick="changeWorkout('back',this)">Back</button>
+  <button onclick="changeWorkout('legs',this)">Legs</button>
+  <button onclick="changeWorkout('shoulders',this)">Shoulders</button>
+  <button onclick="changeWorkout('arms',this)">Arms</button>
+</div>
+
+<div class="video-box">
+  <video id="workoutVideo" controls autoplay muted></video>
+</div>
+
+<div class="content" id="workoutContent"></div>
+</section>
+
+<section id="booking" class="section">
+<h1>Book Your Training</h1>
+<div class="booking" id="bookingForm">
+
+  <input id="name" placeholder="Name">
+  <input id="email" placeholder="Email">
+  <input id="mobile" placeholder="Mobile">
+
+  <label>Select Timing Slot</label>
+  <div class="slots">
+    <button onclick="selectSlot(this)">5–6 AM</button>
+    <button onclick="selectSlot(this)">6–7 AM</button>
+    <button onclick="selectSlot(this)">7–8 AM</button>
+  </div>
+
+  <button onclick="openQR()">Proceed to Payment</button>
+</div>
+</section>
+
+<section id="qrPage" class="section" style="display:none">
+  <h1>Payment & Confirmation</h1>
+  <div class="booking">
+    <p id="summaryText"></p>
+    <img src="images/i1.png" height="150">
+    <button onclick="goTop()">⬆ Go to Top</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Power-Core GYM</p>
+</footer>
+
+<!-- JS FILE -->
+<script src="js/script.js"></script>
+</body>
+</html>
